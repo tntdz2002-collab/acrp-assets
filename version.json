@@ -6,5 +6,13 @@
     "changelog_en":  "",
     "changelog_ar":  "",
     "items_version":  1,
-    "items_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/items-v1/items.zip"
+    "items_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/items-v1/items.zip",
+    "maintenance_en":  "",
+    "maintenance_ar":  "",
+    "maintenance":  false,
+    "links":  {
+                  "discord":  "",
+                  "instagram":  "",
+                  "youtube":  ""
+              }
 }
