@@ -14,5 +14,35 @@
                   "discord":  "",
                   "instagram":  "",
                   "youtube":  ""
-              }
+              },
+    "gamefiles":  {
+                      "version":  1,
+                      "parts":  [
+                                    {
+                                        "url":  "https://github.com/tntdz2002-collab/acrp-gamefiles/releases/download/gamefiles-v1/cache.zip.part1",
+                                        "size":  419430400,
+                                        "sha256":  "e785f0039d0726d6824d94aaeb45336edeb1ae574a7f7b390b1d496138970e94"
+                                    },
+                                    {
+                                        "url":  "https://github.com/tntdz2002-collab/acrp-gamefiles/releases/download/gamefiles-v1/cache.zip.part2",
+                                        "size":  419430400,
+                                        "sha256":  "1e48beba78dba57c542bb49461ced6d4feb84248c72739e59cb48d3faaaa44ec"
+                                    },
+                                    {
+                                        "url":  "https://github.com/tntdz2002-collab/acrp-gamefiles/releases/download/gamefiles-v1/cache.zip.part3",
+                                        "size":  419430400,
+                                        "sha256":  "8944f25b5d8b49ec2e48180db4c7be38f1605ab4fd4e280fef59c7f95af3ace7"
+                                    },
+                                    {
+                                        "url":  "https://github.com/tntdz2002-collab/acrp-gamefiles/releases/download/gamefiles-v1/cache.zip.part4",
+                                        "size":  419430400,
+                                        "sha256":  "2acd0a9e6be26e8e066b8a257b12435ca5e649bc77f3ea9d8600f610ab145b56"
+                                    },
+                                    {
+                                        "url":  "https://github.com/tntdz2002-collab/acrp-gamefiles/releases/download/gamefiles-v1/cache.zip.part5",
+                                        "size":  9099688,
+                                        "sha256":  "8469f760486732e330c34972de6e8c0a6d425ee1959410ce62a0a5cf4f812b29"
+                                    }
+                                ]
+                  }
 }
