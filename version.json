@@ -1,10 +1,10 @@
 {
-    "versionCode":  119,
+    "versionCode":  130,
     "versionName":  "build_1.0.1",
     "apk_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/test-106/ACRP.apk",
     "force":  false,
     "changelog_en":  "",
-    "changelog_ar":  "",
+    "changelog_ar":  "📱 هاتف جديد داخل اللعبة: كاميرا وسيلفي ومعرض الصور، جهات اتصال ورسائل ومكالمات، يوتيوب، وتنبيه يظهر من الأسفل عند المكالمة أو الرسالة.\n📰 المنشورات: قريباً.\n💬 دردشة جديدة، وبحث في الأوامر، ورسائل السيرفر في صندوق واحد.\n🚗 عداد سرعة جديد بثلاثة أشكال، وإشارات انعطاف، وأزرار قيادة وتحكم قابلة للتخصيص.\n🎙️ صوت المايك أوضح، ويبقى مفتوحاً حتى تضغط مرة أخرى.\n🛡️ مؤشر المنطقة الآمنة أو الخطيرة داخل واجهة اللعبة.\n🔧 إصلاحات وتحسينات في الأداء.",
     "items_version":  1,
     "items_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/items-v1/items.zip",
     "clothes_version":  1,
