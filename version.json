@@ -1,10 +1,10 @@
 {
-    "versionCode":  131,
+    "versionCode":  132,
     "versionName":  "build_1.0.1",
     "apk_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/test-106/ACRP.apk",
     "force":  false,
     "changelog_en":  "",
-    "changelog_ar":  "🎬 فيديو تحميل جديد بشاشة كاملة، مع زر لإطفاء الصوت.\n📞 المكالمة تبان كشريط فوق الشاشة: قبول أو رفض بلا ما تحل الهاتف.\n📸 تطبيق Instagram جديد داخل الهاتف: قصص وملفات وأصدقاء.\n🏍️ إمالة الموطور والدراجة وتحسينات في عداد السرعة.\n🔧 إصلاحات.",
+    "changelog_ar":  "💬 رسائل خاصة بين الأصدقاء في Instagram: نص وصور، مع إشعار.\n🎙️ إصلاح الميكروفون.\n📹 مكالمة الفيديو تظهر وتفتح كمكالمة فيديو.\n⌨️ إصلاح الدردشة التي كانت تفتح مرة وتتعطل مرة.\n🔧 إصلاح خروج مفاجئ من اللعبة على هواتف 64-bit.",
     "items_version":  1,
     "items_url":  "https://github.com/tntdz2002-collab/acrp-assets/releases/download/items-v1/items.zip",
     "clothes_version":  1,
